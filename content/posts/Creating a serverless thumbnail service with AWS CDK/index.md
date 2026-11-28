@@ -9,10 +9,10 @@ This article describes how to build a service that automatically creates thumbna
 
 To create our service we will use S3 - the AWS file storage service - to store the pictures and thumbnails, and AWS Lambda - the AWS serverless computing service - to create the thumbnails. When a user uploads a picture to the source S3 bucket, a lambda function will be triggered, that will execute our code to generate the thumbnails and will put it into a target bucket. The process for doing so is described in the detailed step-by-step manual below.
 
-To define the cloud resources of our service within AWS, we will use AWS CDK (Cloud development kit, https://aws.amazon.com/de/cdk/), a new library to write infrastructure code. In this example we will use Typescript as our programming language of choice.
+To define the cloud resources of our service within AWS, we will use [AWS CDK](https://aws.amazon.com/de/cdk/) (Cloud Development Kit), a new library to write infrastructure code. In this example we will use Typescript as our programming language of choice.
 
 {{< notice note >}}
-The final code can be downloaded at https://github.com/lukstei/thumbnail-service-cdk.
+The final code can be downloaded on [GitHub](https://github.com/lukstei/thumbnail-service-cdk).
 {{< /notice >}}
 
 ### Getting started with the AWS CDK

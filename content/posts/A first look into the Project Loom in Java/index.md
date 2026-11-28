@@ -22,7 +22,7 @@ As a major advantage of virtual threads over the event loop approach, is that on
 It is also not necessary, as for example in Javascript, to split its code into two worlds (synchronous/asynchronous) (the so-called Blue/Red-World problem, see [Blog post: What Color is Your Function?](http://journal.stuffwithstuff.com/2015/02/01/what-color-is-your-function/)).
 ![Symptom of the Blue/Red-World problem in node.js: The same functionality must be provided in both variants (synchronous/asynchronous)](node.png "Symptom of the Blue/Red-World problem in node.js: The same functionality must be provided in both variants (synchronous/asynchronous)")
 
-Preview builds of Project Loom are available at https://jdk.java.net/loom/. At first glance one won't see much change, because the existing thread APIs are reused for virtual threads as much as possible.
+Preview builds of Project Loom are available on [jdk.java.net/loom](https://jdk.java.net/loom/). At first glance one won't see much change, because the existing thread APIs are reused for virtual threads as much as possible.
 
 Ideally, the end user of a framework won't notice much, but will benefit from it bit by bit when virtual thread support is arriving in frameworks and libraries. Whether it is really possible to reuse as much code without changes as the Project-Loom developers had in mind will become apparent over time.
 
