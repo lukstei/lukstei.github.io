@@ -26,4 +26,6 @@ In my free time, besides more conventional leisure activities, like spending tim
 
 Lately, I'm also interested in non-overhyped stuff like [Bayesian statistics](https://www.pymc.io/welcome.html). I also discovered the [self-hosting scene](https://www.reddit.com/r/selfhosted/) and started to overengineer my own server(s).
 
+You can find some of my open-source work on the [Projects](/projects/) page, and write-ups on the [blog](/posts/).
+
 Feel free to reach out! I am always happy to connect with like-minded people. You can either send me a message or connect on [GitHub](https://github.com/lukstei).
